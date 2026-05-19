@@ -1,5 +1,24 @@
 {
   "version": "1.0",
-  "updatedAtUtc": null,
-  "keys": []
+  "updatedAtUtc": "2026-05-19T11:46:37.184Z",
+  "keys": [
+    {
+      "key": "INF-LPMJ-XNBB-M3NZ",
+      "status": "available",
+      "durationDays": 30,
+      "windowLimit": 1,
+      "modules": [
+        "pico_boss",
+        "farm_afk"
+      ],
+      "hwidHash": null,
+      "activatedAtUtc": null,
+      "expiresAtUtc": null,
+      "createdAtUtc": "2026-05-19T11:46:37.184Z",
+      "lastValidatedAtUtc": null,
+      "validationCount": 0,
+      "customerName": "Cliente Teste",
+      "notes": "Teste inicial Infinity"
+    }
+  ]
 }
