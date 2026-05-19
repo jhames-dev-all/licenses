@@ -1,53 +1,5 @@
 {
   "version": "1.0",
-  "keys": [
-    {
-      "key": "INF-TEST-0001-ABCD",
-      "status": "available",
-      "durationDays": 30,
-      "windowLimit": 1,
-      "modules": ["pico_boss", "farm_afk"],
-      "hwidHash": null,
-      "activatedAtUtc": null,
-      "expiresAtUtc": null,
-      "customerName": "Teste",
-      "notes": "Key de teste para Infinity"
-    },
-    {
-      "key": "INF-FARM-0002-EFGH",
-      "status": "available",
-      "durationDays": 30,
-      "windowLimit": 1,
-      "modules": ["farm_afk"],
-      "hwidHash": null,
-      "activatedAtUtc": null,
-      "expiresAtUtc": null,
-      "customerName": "Teste Farm",
-      "notes": "Libera apenas Farm Seguro"
-    },
-    {
-      "key": "INF-PICO-0003-IJKL",
-      "status": "available",
-      "durationDays": 30,
-      "windowLimit": 1,
-      "modules": ["pico_boss"],
-      "hwidHash": null,
-      "activatedAtUtc": null,
-      "expiresAtUtc": null,
-      "customerName": "Teste Pico",
-      "notes": "Libera apenas Auto Invocação Boss"
-    },
-    {
-      "key": "INF-BLOCK-0004-ZZZZ",
-      "status": "blocked",
-      "durationDays": 30,
-      "windowLimit": 1,
-      "modules": ["pico_boss", "farm_afk"],
-      "hwidHash": null,
-      "activatedAtUtc": null,
-      "expiresAtUtc": null,
-      "customerName": "Bloqueada",
-      "notes": "Exemplo de key bloqueada"
-    }
-  ]
+  "updatedAtUtc": null,
+  "keys": []
 }
