@@ -1,24 +1,26 @@
 {
   "version": "1.0",
-  "updatedAtUtc": "2026-05-19T11:46:54.590Z",
+  "updatedAtUtc": "2026-05-19T12:01:12.806Z",
   "keys": [
     {
       "key": "INF-LPMJ-XNBB-M3NZ",
-      "status": "available",
+      "status": "active",
       "durationDays": 30,
       "windowLimit": 1,
       "modules": [
         "pico_boss",
         "farm_afk"
       ],
-      "hwidHash": null,
-      "activatedAtUtc": null,
-      "expiresAtUtc": null,
+      "hwidHash": "cee86ab7b3638711d7629ffd2baadb0a8954ec68af1ab1e504c7bea89e9d50c7",
+      "activatedAtUtc": "2026-05-19T12:01:12.806Z",
+      "expiresAtUtc": "2026-06-18T12:01:12.806Z",
       "createdAtUtc": "2026-05-19T11:46:37.184Z",
-      "lastValidatedAtUtc": null,
-      "validationCount": 0,
+      "lastValidatedAtUtc": "2026-05-19T12:01:12.806Z",
+      "validationCount": 1,
       "customerName": "Cliente Teste",
-      "notes": "Teste inicial Infinity"
+      "notes": "Teste inicial Infinity",
+      "firstActivatedAppVersion": "1.0.0.0",
+      "lastValidatedAppVersion": "1.0.0.0"
     },
     {
       "key": "INF-RPJK-94E8-QHBM",
