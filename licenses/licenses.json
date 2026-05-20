@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAtUtc": "2026-05-20T09:23:24.231Z",
+  "updatedAtUtc": "2026-05-20T09:24:24.207Z",
   "keys": [
     {
       "key": "INF-LPMJ-XNBB-M3NZ",
@@ -35,8 +35,8 @@
       "activatedAtUtc": "2026-05-19T12:32:33.510Z",
       "expiresAtUtc": "2026-06-18T12:32:33.510Z",
       "createdAtUtc": "2026-05-19T11:46:54.590Z",
-      "lastValidatedAtUtc": "2026-05-20T09:23:24.231Z",
-      "validationCount": 63,
+      "lastValidatedAtUtc": "2026-05-20T09:24:24.207Z",
+      "validationCount": 64,
       "customerName": "Cliente Teste",
       "notes": "Teste inicial Infinity",
       "firstActivatedAppVersion": "1.0.0.0",
